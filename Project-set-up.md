@@ -60,6 +60,10 @@ In this project, we have used black formatter in order to write clean code based
 3. Let's add the formatter that we want to use, type in the settings browser `python formatting provider` and select `black`
 ![image](https://user-images.githubusercontent.com/15079859/228974406-a43ed414-51ba-4d57-a889-8f411b49b6f2.png)
 
+You can add a plugin that helps you with the formatter:
+![image](https://user-images.githubusercontent.com/15079859/229849199-c415db53-c336-4bfe-a341-bc85d2bc98ea.png)
+
+
 Now, when you write or update python code, you would have warnings if the code format is not correct.
 
 
