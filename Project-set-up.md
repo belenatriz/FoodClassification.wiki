@@ -31,6 +31,9 @@ Once that is activated, in the command line, the activated environment would app
 
 Once that is finished, the environment is ready.
 
+In order to generate the requirements file, it is necessary to launch the following command with the environment activated:
+`pip3 freeze > requirements.txt `
+
 ## Use the environment in Visual Studio Code
 
 If you need to install Visual Studio Code, please follow the instructions described [here](https://code.visualstudio.com/docs/setup/linux).
